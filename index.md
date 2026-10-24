@@ -11,7 +11,8 @@ at your in-person conference,
 or on your podcast,
 for a sliding scale
 from "free for free conferences where I would be anyway"
-to "full expenses (maybe more) for big for-profit conferences".
+to "full expenses (maybe more) for big for-profit conferences".&nbsp;
+That said, see the other big news below.
 
 If you want me to
 [speak](speaking) at your _corporate_ event,
@@ -32,10 +33,10 @@ you have two choices.&nbsp;
 Either convince me that
 it will be fun enough and/or for a good enough cause
 that I should do it for _free_,
-or pay well enough that it's worth coming out of retirement.<!--&nbsp;
-($10,000 _minimum_,
-mid-$1xx/hour _minimum_ for any hourly work,
-and 20 hours/week _maximum_.)-->
+or pay well enough that it's worth coming out of retirement.&nbsp;
+(€150/hour _minimum_ for any hourly work,
+€10,000 minimum _total_,
+and 20 hours/week _maximum bandwidth_.)
 
 <!--
 I do these mainly for
@@ -49,11 +50,13 @@ See
 -->
 
 The other big news that will affect potential clients,
-is that I will soon be moving to Portugal!&nbsp;
-This is currently slated for late July 2026.&nbsp;
+is that I have moved to Portugal!&nbsp;
+(That's why the pricing is now in euros, not dollars.)&nbsp;
 Unfortunately, it also means that
-international travel will be severely limited
-in August, probably September, and possibly October.
+international travel will be
+off limits until
+at least April,
+due to visa rules.
 
 <small>
 (The design and wording of this whole site is under renovation.&nbsp;
